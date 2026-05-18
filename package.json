@@ -1,0 +1,40 @@
+{
+  "name": "terbilang-id",
+  "version": "1.0.0",
+  "description": "Convert numbers into Indonesian words",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "dev": "tsup src/index.ts --watch",
+    "test": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "terbilang",
+    "indonesia",
+    "rupiah",
+    "number-to-words"
+  ],
+  "author": "Egho Pratama",
+  "license": "MIT",
+  "repository": {
+  "type": "git",
+    "url": "git+https://github.com/EghoPratama/terbilang-id.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EghoPratama/terbilang-id/issues"
+  },
+  "homepage": "https://github.com/EghoPratama/terbilang-id#readme",
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.22.1",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.6"
+  }
+}
